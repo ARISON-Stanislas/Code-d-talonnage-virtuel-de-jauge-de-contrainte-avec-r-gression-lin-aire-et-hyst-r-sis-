@@ -1,0 +1,1 @@
+# Code-d-talonnage-virtuel-de-jauge-de-contrainte-avec-r-gression-lin-aire-et-hyst-r-sis-
